@@ -1,0 +1,10 @@
+{
+  "id": "claudian-studio",
+  "name": "Claudian Studio",
+  "version": "2.3.47-studio.1",
+  "minAppVersion": "1.13.0",
+  "description": "A personal fork of Claudian that embeds Claude Code, Codex, and other coding agents in your vault, with extra workspace features such as a floating chat window.",
+  "author": "tlatndms2-droid (fork of Claudian by Yishen Tu)",
+  "authorUrl": "https://github.com/tlatndms2-droid",
+  "isDesktopOnly": true
+}
