@@ -15,10 +15,13 @@ body.cp-zen-hidden .claudian-container.claudian-zen { display: none !important; 
 .claudian-zen--expanded .cs-zen-resize-top{display:block}
 .cs-zen-resize-top:after{content:"";position:absolute;left:50%;top:3px;width:40px;height:3px;border-radius:2px;background:var(--text-faint);transform:translate(-50%);opacity:0;transition:opacity .12s ease}
 .cs-zen-resize-top:hover:after,.cs-zen--resizing .cs-zen-resize-top:after{opacity:1}
-.cs-zen-resize-side{position:absolute;bottom:var(--claudian-zen-padding);width:10px;height:56px;cursor:ew-resize;pointer-events:auto;z-index:2}
-.cs-zen-resize-left{left:-3px}
-.cs-zen-resize-right{right:-3px}
-.cs-zen-resize-side:after{content:"";position:absolute;top:50%;left:3px;width:3px;height:28px;border-radius:2px;background:var(--text-faint);transform:translateY(-50%);opacity:0;transition:opacity .12s ease}
+.cs-zen-resize-side{position:absolute;bottom:var(--cs-comp-bottom,var(--claudian-zen-padding));height:var(--cs-comp-h,44px);width:12px;cursor:ew-resize;pointer-events:auto;z-index:2}
+.cs-zen-resize-left{left:calc(var(--cs-comp-inset,var(--claudian-zen-padding)) - 12px)}
+.cs-zen-resize-right{right:calc(var(--cs-comp-inset,var(--claudian-zen-padding)) - 12px)}
+.cs-zen-resize-side:after{content:"";position:absolute;top:50%;left:4px;width:4px;height:min(24px,60%);border-radius:2px;background:var(--text-faint);transform:translateY(-50%);opacity:0;transition:opacity .12s ease}
+.cs-zen-resize-side:hover:after{background:var(--interactive-accent)}
+.claudian-container.claudian-zen.cs-zen--fixed-history .claudian-zen-history{height:var(--cs-zen-history-height)}
+.claudian-container.claudian-zen.cs-zen--fixed-history .claudian-zen-history>.claudian-messages-wrapper{flex:1 1 auto}
 .claudian-zen:hover>.cs-zen-resize-side:after,.cs-zen--resizing>.cs-zen-resize-side:after{opacity:1}
 .claudian-container.claudian-zen.cs-zen--resizing{user-select:none}
 .claudian-container.claudian-zen .claudian-zen-composer .claudian-composer-editor,.claudian-container.claudian-zen .claudian-zen-composer .claudian-composer-editor .cm-content{min-height:var(--cs-zen-input-min,36px)}
