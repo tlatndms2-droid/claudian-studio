@@ -2,3 +2,6 @@ body{--claudian-font-px: calc(var(--font-text-size) / 16 * var(--claudian-font-s
 
 /* [claudian_personal] Alt+C floating chat toggle */
 body.cp-zen-hidden .claudian-container.claudian-zen { display: none !important; }
+
+/* Claudian Studio: hide the sidebar tab that hosts the floating chat */
+.workspace-tab-header.cs-zen-host-tab{display:none!important}
