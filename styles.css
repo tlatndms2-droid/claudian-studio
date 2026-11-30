@@ -28,3 +28,10 @@ body.cp-zen-hidden .claudian-container.claudian-zen { display: none !important; 
 .claudian-container.claudian-zen .claudian-zen-composer .claudian-composer-editor .cm-scroller{max-height:var(--cs-zen-input-max,160px)}
 .claudian-nav-dropup-menu.cs-open-down{top:var(--cs-menu-top,100%);bottom:auto;margin-bottom:0}
 .cs-zen-setting-value{min-width:72px;text-align:right;color:var(--text-muted);font-size:var(--font-ui-small);margin-right:8px}
+
+/* cs: 세션 목록 AI 로고 */
+.claudian-history-item-icon.cs-provider-logo{color:var(--text-normal)}
+.claudian-history-item-icon.cs-provider-logo svg{width:16px;height:16px;animation:none}
+.claudian-history-item-icon.cs-provider-logo[data-cs-provider=claude]{color:var(--claudian-brand-claude,#D97757)}
+.claudian-history-item-icon.cs-provider-logo[data-cs-provider=deepseek]{color:var(--claudian-brand-deepseek,#4D6BFE)}
+.claudian-history-item-icon.cs-provider-logo[data-cs-provider=antigravity]{color:var(--claudian-brand-antigravity,#3186FF)}
