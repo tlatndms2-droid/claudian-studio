@@ -76,3 +76,11 @@ body.cp-zen-hidden .claudian-container.claudian-zen { display: none !important; 
 .cs-quote-li-text{font-size:var(--font-ui-small);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cs-quote-li-req{font-size:var(--font-ui-small)}
 .cs-quote-li-req.is-empty{color:var(--text-faint)}
+
+/* cs: 젠 채팅창 핀 */
+.cs-zen-pin{position:absolute;top:6px;right:10px;z-index:3;display:none;padding:4px;border-radius:var(--radius-s);background:var(--background-primary);opacity:.55}
+.claudian-zen--expanded .cs-zen-pin{display:flex}
+.cs-zen-pin:hover{opacity:1}
+.cs-zen-pin svg{width:14px;height:14px}
+.cs-zen--pinned .cs-zen-pin{opacity:1;color:var(--interactive-accent)}
+.cs-zen--pinned .cs-zen-pin svg{fill:currentColor}
