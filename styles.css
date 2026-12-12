@@ -37,7 +37,8 @@ body.cp-zen-hidden .claudian-container.claudian-zen { display: none !important; 
 .claudian-history-item-icon.cs-provider-logo[data-cs-provider=antigravity]{color:var(--claudian-brand-antigravity,#3186FF)}
 
 /* cs: 인용 모드 */
-.cs-quote-bar{position:fixed;z-index:var(--layer-popover,30);display:flex;align-items:stretch;width:min(420px,calc(100vw - 16px));border:1px solid var(--background-modifier-border);border-radius:10px;background:var(--background-primary);box-shadow:var(--shadow-s);overflow:hidden}
+/* 다른 플러그인의 떠 있는 창(UCT 빠른 편집기 z-index 50)보다 위에 떠야 입력창을 누를 수 있어서 60 */
+.cs-quote-bar{position:fixed;z-index:60;display:flex;align-items:stretch;width:min(420px,calc(100vw - 16px));border:1px solid var(--background-modifier-border);border-radius:10px;background:var(--background-primary);box-shadow:var(--shadow-s);overflow:hidden}
 .cs-quote-bar[hidden],.cs-quote-pop[hidden],.cs-quote-panel[hidden]{display:none}
 .cs-quote-bar-icon{display:flex;align-items:flex-start;justify-content:center;padding-top:9px;width:38px;flex:none;background:var(--background-modifier-hover);color:var(--text-normal)}
 .cs-quote-bar-icon svg{width:16px;height:16px}
@@ -59,12 +60,12 @@ body.cp-zen-hidden .claudian-container.claudian-zen { display: none !important; 
 .cs-quote-badge-icon{display:flex}
 .cs-quote-badge-icon svg{width:11px;height:11px}
 .cs-quote-badge-num{font-size:10px;font-weight:700}
-.cs-quote-pop{position:fixed;z-index:var(--layer-popover,30);width:300px;padding:10px;border:1px solid var(--background-modifier-border);border-radius:12px;background:var(--background-primary);box-shadow:var(--shadow-l)}
+.cs-quote-pop{position:fixed;z-index:60;width:300px;padding:10px;border:1px solid var(--background-modifier-border);border-radius:12px;background:var(--background-primary);box-shadow:var(--shadow-l)}
 .cs-quote-pop-head{margin-bottom:6px;font-size:var(--font-ui-smaller);color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cs-quote-pop-input,.cs-quote-li-input{width:100%;min-height:60px;resize:vertical;font-family:inherit;font-size:var(--font-ui-small)}
 .cs-quote-pop-row{display:flex;align-items:center;gap:6px;margin-top:8px}
 .cs-quote-pop-gap{flex:1}
-.cs-quote-panel{position:fixed;z-index:var(--layer-popover,30);overflow-y:auto;padding:6px;border:1px solid var(--background-modifier-border);border-radius:12px;background:var(--background-primary);box-shadow:var(--shadow-l)}
+.cs-quote-panel{position:fixed;z-index:60;overflow-y:auto;padding:6px;border:1px solid var(--background-modifier-border);border-radius:12px;background:var(--background-primary);box-shadow:var(--shadow-l)}
 .cs-quote-li{padding:8px 10px;border-radius:8px;cursor:pointer}
 .cs-quote-li+.cs-quote-li{margin-top:2px;border-top:1px solid var(--background-modifier-border)}
 .cs-quote-li:hover{background:var(--background-modifier-hover)}
